@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "sidly.discord_bot"
-version = "1.10.12"
+version = "1.10.13"
 
 repositories {
     mavenCentral()
