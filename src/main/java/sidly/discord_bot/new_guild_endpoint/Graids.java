@@ -288,6 +288,7 @@ public class Graids {
         NOL("Orphion's Nexus of Light"),
         TCC("The Canyon Colossus"),
         TNA("The Nameless Anomaly"),
+        WTP("The Wartorn Palace"),
         ALL("All"),
         NONE("None");
 
